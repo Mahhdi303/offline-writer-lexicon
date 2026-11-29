@@ -1,0 +1,23 @@
+LEXICON — Dictionnaire, Thésaurus, Phrasier Narratif & Traducteur FR -> EN
+===========================================================================
+
+COMMENT INSTALLER ET LANCER SUR WINDOWS :
+
+1. Prérequis : Python 3.11 (ou 3.12) installé sur Windows
+   (depuis https://www.python.org/downloads/ — cochez bien "Add Python to PATH").
+
+2. Extrayez tout le contenu de ce dossier .zip dans un dossier normal
+   (par exemple : C:\Lexicon\ ou sur votre Bureau).
+
+3. Double-cliquez sur LANCER_DICO.bat :
+   - Au TOUT PREMIER lancement uniquement (connexion Internet requise),
+     le script crée l'environnement Python local, installe les dépendances
+     et télécharge les bases hors-ligne (WordNet + modèle FR -> EN).
+   - Tous les lancements suivants sont instantanés et 100 % hors-ligne.
+
+RACCOURCIS UTILES DANS L'APPLICATION :
+- Ctrl + 1 / Ctrl + 2 / Ctrl + 3 : changer d'onglet
+- Ctrl + F : aller à la barre de recherche
+- Flèches Haut / Bas + Entrée : choisir une suggestion
+- Échap : vider la barre de recherche
+- Bouton "Ctrl+Alt+D" : raccourci global pour chercher le mot copié

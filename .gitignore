@@ -1,0 +1,21 @@
+# Environnement Python & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Bases générées localement au premier lancement (trop lourdes pour Git)
+data/
+
+# Données personnelles utilisateur
+vocab_list.json
+
+# Dossier et archive de partage générés
+Lexicon_Partage/
+Lexicon_Partage.zip
+
+# Éditeurs / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

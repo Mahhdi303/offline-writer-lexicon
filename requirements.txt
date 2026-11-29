@@ -1,0 +1,6 @@
+PySide6
+nltk
+rapidfuzz
+pyttsx3
+argostranslate
+pyarrow
