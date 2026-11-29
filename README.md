@@ -5,27 +5,23 @@
 ![Offline](https://img.shields.io/badge/Mode-100%25%20Offline-2EA043?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-F2B84B?style=flat-square)
 
-> **A distraction-free, dark-mode desktop writing studio (< 10 ms search, zero ads, 100% offline)** built for **English authors**, **French authors**, and **bilingual FR ⇄ EN writers**.
-
-*(Un studio d'écriture Windows sombre, sans publicité, pilotable au clavier et 100 % hors-ligne — conçu aussi bien pour les auteurs strictement anglophones ou francophones que pour les auteurs bilingues FR ⇄ EN.)*
+**Lexicon** is a 100% offline, dark-mode Windows writing studio—not just a translator. Built for English, French, and bilingual authors, it originated as a personal project to unify everyday writing tools in one distraction-free window and eliminate the ads, slow page loads, and scattered browser tabs that break creative flow.
 
 ---
 
-## ✨ Why Lexicon? / Pourquoi Lexicon ?
+## ✨ Core Features
 
-Most online dictionaries and thesauri break your writing flow with ads, slow page loads, bright backgrounds, and scattered browser tabs. **Lexicon** puts everything in one fast, calm dark-themed window:
-
-### 1. Bilingual Dictionary & Thesaurus (`EN | FR`, < 10 ms)
-- **147,306 English words** (Princeton WordNet) + **205,007 French headwords** (WiktionaryX / CNRS + WordNet `omw-1.4/fra`).
-- **Instant autocomplete (< 1 ms)** with accent-insensitive matching (`ephemere` → `éphémère`) and typo-tolerant fuzzy search (~5–7 ms).
-- **Rich word cards**: parts of speech, numbered definitions with examples, **clickable synonyms & antonyms**, cross-language equivalents, browser-style history (`Alt + Left / Right`), and **offline pronunciation** (Windows SAPI5).
+### 1. Instant Dictionary & Thesaurus (`EN | FR`, < 200 ms)
+- **147,306 English words** (Princeton WordNet) and **205,007 French headwords** (WiktionaryX / CNRS + WordNet `omw-1.4/fra`).
+- **Sub-10 ms autocomplete** with accent-insensitive matching (`ephemere` → `éphémère`) and typo-tolerant fuzzy search.
+- **Rich word cards**: parts of speech, numbered definitions with usage examples, **clickable synonyms & antonyms**, cross-language equivalents, browser-style navigation history (`Alt + Left / Right`), and **offline pronunciation** (Windows SAPI5).
 - **Optional global hotkey (`Ctrl + Alt + D`)**: bring Lexicon to the foreground and look up whatever word is in your clipboard.
 
-### 2. Narrative Phrasebook (« Show, Don't Tell ») (`EN | FR`)
+### 2. Narrative Phrasebook ("Show, Don't Tell") (`EN | FR`)
 - **612 English** + **510 native French** crisp, sensory literary phrases (`expressions.json` & `expressions_fr.json`), organized into **8 major categories** and **51 subcategories**.
-- Strict separation between **`MAIN POV`** (internal sensation/perception) and **`OTHER POV` / `POV AUTRE`** (observed body language & micro-expressions).
+- Strict separation between **`MAIN POV`** (internal sensation and perception) and **`OTHER POV`** (observed body language and micro-expressions).
 - **Instant bilingual search** (accent-insensitive).
-- **Grammatical pronoun adapter**: switch between `Auto / I / He / She / They` (EN) or `Auto / Je / Il / Elle / Ils / Elles` (FR) with full verb & gender agreement before **1-click copy**.
+- **Grammatical pronoun adapter**: switch between `Auto / I / He / She / They` (EN) or `Auto / Je / Il / Elle / Ils / Elles` (FR) with full verb and gender agreement before **1-click copy**.
 - **1-click `⇄ EN` / `⇄ FR` bridge** on every card to jump to the matching category in the other language, plus favorites (`★`) and custom phrase creation (`+ Add`).
 
 ### 3. Offline Bidirectional Translator (`FR ⇄ EN`)
@@ -34,7 +30,7 @@ Most online dictionaries and thesauri break your writing flow with ads, slow pag
 
 ### 4. Bilingual Vocabulary Notebook & Live UI Switcher
 - Save favorite **EN** and **FR** words in `vocab_list.json`, filter instantly, and export to **Markdown** or **CSV**.
-- Switch the entire UI between **French and English (`🌐 FR` / `🌐 EN`)** on the fly without restarting.
+- Switch the entire UI between **English and French (`🌐 EN` / `🌐 FR`)** on the fly without restarting.
 
 ---
 
@@ -43,12 +39,12 @@ Most online dictionaries and thesauri break your writing flow with ads, slow pag
 1. Install **Python 3.11** (or 3.12) from [python.org](https://www.python.org/downloads/) *(check **"Add Python to PATH"** during setup)*.
 2. Download the repository (or the zip from **Releases**) and extract it to a folder.
 3. Double-click **`LANCER_DICO.bat`**:
-   - On the **very first launch only** (internet required), it automatically creates `.venv`, installs dependencies, and builds the offline SQLite databases & translation models.
+   - On the **very first launch only** (internet required), it automatically creates `.venv`, installs dependencies, and builds the offline SQLite databases and translation models.
    - Every launch after that is instant and **100% offline**.
 
 ---
 
-## ⌨️ Keyboard Shortcuts / Raccourcis clavier
+## ⌨️ Keyboard Shortcuts
 
 | Shortcut | Action |
 | --- | --- |
@@ -62,7 +58,7 @@ Most online dictionaries and thesauri break your writing flow with ads, slow pag
 
 ---
 
-## 🤝 Contributing / Contribuer
+## 🤝 Contributing
 
 Want to expand the *Show, Don't Tell* phrasebooks?
 Edit `generate_expressions.py` (English) or `generate_expressions_fr.py` (French) and submit a Pull Request! Short, sensory, non-cliché formulations are always welcome.
