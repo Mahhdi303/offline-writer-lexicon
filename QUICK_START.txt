@@ -1,0 +1,23 @@
+LEXICON — Offline Dictionary, Show-Don't-Tell Phrasebook & FR <-> EN Translator
+==================================================================================
+
+HOW TO INSTALL & RUN ON WINDOWS:
+
+1. Prerequisite: Python 3.11 (or 3.12) installed on Windows
+   (from https://www.python.org/downloads/ — make sure to check "Add Python to PATH").
+
+2. Extract the entire contents of this .zip archive into a regular folder
+   (for example: C:\Lexicon\ or on your Desktop).
+
+3. Double-click LAUNCH_LEXICON.bat:
+   - On the VERY FIRST launch only (Internet connection required),
+     the script creates a local Python environment, installs dependencies,
+     and downloads the offline databases (WordNet + French WiktionaryX + Argos FR<->EN).
+   - Every subsequent launch is instant and 100% offline.
+
+USEFUL SHORTCUTS:
+- Ctrl + 1 / Ctrl + 2 / Ctrl + 3 : switch between Dictionary, Phrasebook, and Translator
+- Ctrl + F / Ctrl + L : focus the active tab's search bar
+- Up / Down Arrows + Enter : pick an autocomplete suggestion
+- Esc : clear the search bar
+- "Ctrl+Alt+D" button : global Windows shortcut to look up copied clipboard text

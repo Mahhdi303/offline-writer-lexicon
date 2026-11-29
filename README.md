@@ -9,6 +9,19 @@
 
 ---
 
+## 📸 Screenshots
+
+### Dictionary & Thesaurus (`EN | FR`, < 10 ms)
+![Dictionary & Thesaurus](docs/screenshot-dictionary.png)
+
+### Narrative Phrasebook ("Show, Don't Tell") (`EN | FR`)
+![Narrative Phrasebook](docs/screenshot-phrasebook.jpg)
+
+### Offline Bidirectional Translator (`FR ⇄ EN`)
+![Offline FR ⇄ EN Translator](docs/screenshot-translator.png)
+
+---
+
 ## ✨ Core Features
 
 ### 1. Instant Dictionary & Thesaurus (`EN | FR`, < 200 ms)
@@ -38,7 +51,7 @@
 
 1. Install **Python 3.11** (or 3.12) from [python.org](https://www.python.org/downloads/) *(check **"Add Python to PATH"** during setup)*.
 2. Download the repository (or the zip from **Releases**) and extract it to a folder.
-3. Double-click **`LANCER_DICO.bat`**:
+3. Double-click **`LAUNCH_LEXICON.bat`**:
    - On the **very first launch only** (internet required), it automatically creates `.venv`, installs dependencies, and builds the offline SQLite databases and translation models.
    - Every launch after that is instant and **100% offline**.
 
