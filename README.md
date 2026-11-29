@@ -1,4 +1,4 @@
-# Lexicon — Offline Dictionary, Narrative Phrasebook & FR ⇄ EN Translator
+# Lexicon — Offline Dictionary, Show-Don't-Tell Phrasebook & Translator
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square)
